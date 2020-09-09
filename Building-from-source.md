@@ -1,5 +1,3 @@
-# Installation instructions
-
 ## Basic
 
 ````sh
